@@ -42,3 +42,13 @@ signal resources_changed(new_amounts: Dictionary)
 ## 参数：新的状态字符串（如"playing", "paused", "building_menu"）
 ## 用途：暂停/恢复游戏、切换UI界面、保存/加载
 signal game_state_changed(new_state: String)
+
+## 建筑生产资源时发射
+## 参数：建筑实例ID、资源类型、生产数量
+## 用途：更新资源管理器、显示生产特效、统计产量
+signal building_resource_produced(building_id: int, resource_type: String, amount: int)
+
+## 建筑存储变化时发射（如Miner内部存储）
+## 参数：建筑实例ID、存储类型、当前数量、容量
+## 用途：显示存储进度条、提示存储已满
+signal building_storage_changed(building_id: int, storage_type: String, current: int, capacity: int)

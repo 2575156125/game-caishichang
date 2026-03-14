@@ -155,7 +155,7 @@ func try_place_at(grid_pos: Vector2i) -> bool:
 	# 2. 注册建筑实例
 	var positions = result.valid_positions
 	var id = building_manager.register_building(
-		_current_building, grid_pos, _current_rotation, positions
+		_current_building, grid_pos, _current_rotation, positions,self
 	)
 	
 	# 3. 视觉反馈
