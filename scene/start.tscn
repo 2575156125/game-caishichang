@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c2sn742bpsd5a"]
+
+[ext_resource type="PackedScene" path="res://scene/start_ui.tscn" id="2_xmel7"]
+
+[node name="start" type="Node2D" unique_id=463044935]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=370474367]
+
+[node name="startUI" parent="Camera2D" unique_id=1594364775 instance=ExtResource("2_xmel7")]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5

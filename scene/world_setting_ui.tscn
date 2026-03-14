@@ -1,0 +1,124 @@
+[gd_scene format=3 uid="uid://du13fc6cj3mq8"]
+
+[node name="worldSettingUI" type="Control" unique_id=1774410313]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 29.0
+offset_right = 29.0
+
+[node name="settingTabBar" type="TabBar" parent="." unique_id=573555967]
+layout_mode = 0
+offset_left = -28.0
+offset_right = 370.0
+offset_bottom = 40.0
+current_tab = 0
+tab_count = 2
+tab_0/title = "世界属性"
+tab_1/title = "矿物设置"
+metadata/_edit_lock_ = true
+
+[node name="worldDetailSetting" type="VBoxContainer" parent="." unique_id=891834147]
+layout_mode = 0
+offset_left = -28.0
+offset_top = 43.0
+offset_right = 340.0
+offset_bottom = 144.0
+metadata/_edit_lock_ = true
+
+[node name="worldName" type="HBoxContainer" parent="worldDetailSetting" unique_id=211498710]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="worldDetailSetting/worldName" unique_id=1403879242]
+layout_mode = 2
+text = "世界名字"
+
+[node name="LineEdit" type="LineEdit" parent="worldDetailSetting/worldName" unique_id=1472983089]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+
+[node name="worldSeed" type="HBoxContainer" parent="worldDetailSetting" unique_id=521151035]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="worldDetailSetting/worldSeed" unique_id=488685162]
+layout_mode = 2
+text = "世界种子"
+
+[node name="LineEdit" type="LineEdit" parent="worldDetailSetting/worldSeed" unique_id=489542291]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+
+[node name="worldSeed2" type="HBoxContainer" parent="worldDetailSetting" unique_id=80644682]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="worldDetailSetting/worldSeed2" unique_id=1442509753]
+layout_mode = 2
+text = "世界大小"
+
+[node name="OptionButton" type="OptionButton" parent="worldDetailSetting/worldSeed2" unique_id=647835901]
+layout_mode = 2
+item_count = 4
+popup/item_0/text = "128*128"
+popup/item_0/id = 0
+popup/item_1/text = "256*256"
+popup/item_1/id = 1
+popup/item_2/text = "512*512"
+popup/item_2/id = 2
+popup/item_3/text = "1024*1024"
+popup/item_3/id = 3
+
+[node name="oreDetailSetting" type="VBoxContainer" parent="." unique_id=210322344]
+visible = false
+layout_mode = 0
+offset_left = -24.0
+offset_top = 45.0
+offset_right = 244.0
+offset_bottom = 149.0
+metadata/_edit_lock_ = true
+
+[node name="oreName3" type="HBoxContainer" parent="oreDetailSetting" unique_id=1221014793]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="oreDetailSetting/oreName3" unique_id=937916662]
+layout_mode = 2
+text = "粘土密度"
+
+[node name="HScrollBar" type="HScrollBar" parent="oreDetailSetting/oreName3" unique_id=894815719]
+custom_minimum_size = Vector2(200, 20)
+layout_mode = 2
+step = 1.0
+
+[node name="oreName4" type="HBoxContainer" parent="oreDetailSetting" unique_id=1975035321]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="oreDetailSetting/oreName4" unique_id=1459828112]
+layout_mode = 2
+text = "煤矿密度"
+
+[node name="HScrollBar" type="HScrollBar" parent="oreDetailSetting/oreName4" unique_id=1818058706]
+custom_minimum_size = Vector2(200, 20)
+layout_mode = 2
+step = 1.0
+
+[node name="oreName" type="HBoxContainer" parent="oreDetailSetting" unique_id=1795237406]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="oreDetailSetting/oreName" unique_id=1513625333]
+layout_mode = 2
+text = "铜矿密度"
+
+[node name="HScrollBar" type="HScrollBar" parent="oreDetailSetting/oreName" unique_id=272137553]
+custom_minimum_size = Vector2(200, 20)
+layout_mode = 2
+step = 1.0
+
+[node name="oreName2" type="HBoxContainer" parent="oreDetailSetting" unique_id=1736176317]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="oreDetailSetting/oreName2" unique_id=458535056]
+layout_mode = 2
+text = "铁矿密度"
+
+[node name="HScrollBar" type="HScrollBar" parent="oreDetailSetting/oreName2" unique_id=1333604292]
+custom_minimum_size = Vector2(200, 20)
+layout_mode = 2
+step = 1.0

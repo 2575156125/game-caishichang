@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="BuildingDatabase" format=3 uid="uid://bg51uly8t7f4t"]
+
+[ext_resource type="Script" uid="uid://7xbix0cma0rx" path="res://script/core/data/BuildingData.gd" id="1_tourj"]
+[ext_resource type="Script" uid="uid://dos4tjt2uki5s" path="res://script/core/data/BuildingDatabase.gd" id="2_2hu58"]
+[ext_resource type="Resource" uid="uid://crt5ylbmsnfn7" path="res://assests/miner.tres" id="2_d5wh6"]
+
+[resource]
+script = ExtResource("2_2hu58")
+buildings = Array[ExtResource("1_tourj")]([ExtResource("2_d5wh6")])
+metadata/_custom_type_script = "uid://dos4tjt2uki5s"

@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bv4iqaieaw5kg"]
+
+[ext_resource type="PackedScene" uid="uid://du13fc6cj3mq8" path="res://scene/world_setting_ui.tscn" id="1_k40mp"]
+
+[node name="worldSetting" type="Node2D" unique_id=911575606]
+
+[node name="worldSettingUI" parent="." unique_id=1774410313 instance=ExtResource("1_k40mp")]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 32.0
+offset_right = 32.0
+grow_vertical = 2
+size_flags_horizontal = 4

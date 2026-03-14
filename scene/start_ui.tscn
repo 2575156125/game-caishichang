@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://15spykunmgqu"]
+
+[node name="startUI" type="Control" unique_id=1594364775]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2136466300]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -24.0
+offset_right = 24.0
+offset_bottom = 51.0
+grow_horizontal = 2
+
+[node name="gameTitle" type="Label" parent="VBoxContainer" unique_id=245971679]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "采石场"
+
+[node name="startGameButton" type="Button" parent="VBoxContainer" unique_id=878760052]
+layout_mode = 2
+text = "开始游戏"
+
+[node name="loadGameButton" type="Button" parent="VBoxContainer" unique_id=1871872381]
+layout_mode = 2
+text = "加载游戏"
+
+[node name="loadFileGameButton" type="Button" parent="VBoxContainer" unique_id=1275957689]
+layout_mode = 2
+text = "读取游戏"
+
+[node name="settingGameButton2" type="Button" parent="VBoxContainer" unique_id=1713056373]
+layout_mode = 2
+text = "游戏设置"
+
+[node name="exitGameButton3" type="Button" parent="VBoxContainer" unique_id=265359879]
+layout_mode = 2
+text = "退出游戏"
